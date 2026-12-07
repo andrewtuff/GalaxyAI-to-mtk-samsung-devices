@@ -116,8 +116,11 @@ If something goes wrong, remove the module to restore the original state. 🔙
 ## 🧪 Tested on
 
 📱 [A155F] • 🧠 MediaTek • 🎨 One UI [9.0]
+
 📱 [A26 5G] • 🧠 Exynos • 🎨 One UI [9.0]
+
 📱 [A34 5G] • 🧠 MediaTek • 🎨 One UI [9.0]
+
 📱 [A07 A08] • 🧠 MediaTek • 🎨 One UI [9.0]
 
 
